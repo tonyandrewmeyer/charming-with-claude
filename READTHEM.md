@@ -56,6 +56,7 @@ Using LLMs at Oxide](https://rfd.shared.oxide.computer/rfd/0576) - a great set o
 * [AI enthusiasts are in a race against time, AI skeptics are in a race against entropy](https://charity.wtf/2026/06/02/ai-enthusiasts-are-in-a-race-against-time-ai-skeptics-are-in-a-race-against-entropy-xpost/), finding the middle ground
 * [AI demands more engineering discipline, not less](https://charity.wtf/2026/06/15/ai-demands-more-engineering-discipline-not-less-xpost/), a great follow-up to the previous post
 * [Judgement > Output](https://cate.blog/2026/10/20/judgement-output/), thoughts on how making things easier means we need more judgement.
+* [How to be more ambitious: a tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/), interesting ideas (from an Anthropic employee) on what being ambitious with AI can look like.
 
 
 ### Agent instruction files:
